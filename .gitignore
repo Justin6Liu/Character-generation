@@ -1,6 +1,13 @@
 # Downloaded assets
 external_assets/
 
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+*.blend1
+
 # Nested Unity project generated folders
 character-generation/[Ll]ibrary/
 character-generation/[Tt]emp/
