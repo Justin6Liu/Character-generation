@@ -1,0 +1,342 @@
+{
+  "assets": [
+    {
+      "id": "body_knight_medium_01",
+      "type": "body_base",
+      "slot": "body_base",
+      "body_family": "humanoid",
+      "skeleton": "humanoid_v1",
+      "tags": ["knight", "armored", "medium"],
+      "provides_sockets": ["head", "face", "right_hand", "left_hand", "back", "chest", "waist", "shoulder_left", "shoulder_right"],
+      "engine_path": "Assets/Characters/Humanoid/Knight/Body_Knight_Medium_01.prefab"
+    },
+    {
+      "id": "body_demon_large_01",
+      "type": "body_base",
+      "slot": "body_base",
+      "body_family": "humanoid",
+      "skeleton": "humanoid_v1",
+      "tags": ["demon", "heavy", "large"],
+      "provides_sockets": ["head", "face", "right_hand", "left_hand", "back", "waist"],
+      "engine_path": "Assets/Characters/Humanoid/Demon/Body_Demon_Large_01.prefab"
+    },
+    {
+      "id": "body_frog_mage_01",
+      "type": "body_base",
+      "slot": "body_base",
+      "body_family": "humanoid",
+      "skeleton": "humanoid_v1",
+      "tags": ["frog", "small", "humanoid"],
+      "provides_sockets": ["head", "face", "right_hand", "left_hand", "back"],
+      "engine_path": "Assets/Characters/Humanoid/Frog/Body_Frog_Mage_01.prefab"
+    },
+    {
+      "id": "helmet_iron_01",
+      "type": "attachment",
+      "slot": "head_attachment",
+      "body_family": "humanoid",
+      "skeleton": "humanoid_v1",
+      "tags": ["knight", "helmet", "armor"],
+      "requires_sockets": ["head"],
+      "attach_to_socket": "head",
+      "conflicts_with_tags": ["horned"],
+      "engine_path": "Assets/Characters/Attachments/Helmet_Iron_01.prefab",
+      "local_transform": {
+        "position": [0.0, 0.02, 0.0],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [1.0, 1.0, 1.0]
+      }
+    },
+    {
+      "id": "horns_curved_01",
+      "type": "attachment",
+      "slot": "head_attachment",
+      "body_family": "humanoid",
+      "skeleton": "humanoid_v1",
+      "tags": ["demon", "horned", "fantasy"],
+      "requires_sockets": ["head"],
+      "attach_to_socket": "head",
+      "conflicts_with_tags": ["helmet"],
+      "engine_path": "Assets/Characters/Attachments/Horns_Curved_01.prefab",
+      "local_transform": {
+        "position": [0.0, 0.01, 0.0],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [1.0, 1.0, 1.0]
+      }
+    },
+    {
+      "id": "halo_01",
+      "type": "attachment",
+      "slot": "head_attachment",
+      "body_family": "humanoid",
+      "skeleton": "humanoid_v1",
+      "tags": ["angelic", "holy"],
+      "requires_sockets": ["head"],
+      "attach_to_socket": "head",
+      "engine_path": "Assets/Characters/Attachments/Halo_01.prefab",
+      "local_transform": {
+        "position": [0.0, 0.12, 0.0],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [1.0, 1.0, 1.0]
+      }
+    },
+    {
+      "id": "weapon_katana_crystal_01",
+      "type": "attachment",
+      "slot": "right_hand_attachment",
+      "body_family": "humanoid",
+      "skeleton": "humanoid_v1",
+      "tags": ["samurai", "melee", "blade", "frost", "weapon"],
+      "requires_sockets": ["right_hand"],
+      "attach_to_socket": "right_hand",
+      "animation_style": "one_hand_sword",
+      "engine_path": "Assets/Weapons/Katana_Crystal_01.prefab",
+      "local_transform": {
+        "position": [0.0, 0.0, 0.0],
+        "rotation": [0.0, 90.0, 0.0],
+        "scale": [1.0, 1.0, 1.0]
+      }
+    },
+    {
+      "id": "weapon_hammer_giant_01",
+      "type": "attachment",
+      "slot": "right_hand_attachment",
+      "body_family": "humanoid",
+      "skeleton": "humanoid_v1",
+      "tags": ["hammer", "heavy", "knight", "weapon"],
+      "requires_sockets": ["right_hand"],
+      "attach_to_socket": "right_hand",
+      "animation_style": "heavy_hammer",
+      "engine_path": "Assets/Weapons/Hammer_Giant_01.prefab",
+      "local_transform": {
+        "position": [0.0, 0.0, 0.0],
+        "rotation": [0.0, 0.0, 90.0],
+        "scale": [1.0, 1.0, 1.0]
+      }
+    },
+    {
+      "id": "weapon_staff_arcane_01",
+      "type": "attachment",
+      "slot": "right_hand_attachment",
+      "body_family": "humanoid",
+      "skeleton": "humanoid_v1",
+      "tags": ["wizard", "staff", "weapon"],
+      "requires_sockets": ["right_hand"],
+      "attach_to_socket": "right_hand",
+      "animation_style": "staff_magic",
+      "engine_path": "Assets/Weapons/Staff_Arcane_01.prefab",
+      "local_transform": {
+        "position": [0.0, 0.0, 0.0],
+        "rotation": [0.0, 45.0, 0.0],
+        "scale": [1.0, 1.0, 1.0]
+      }
+    },
+    {
+      "id": "weapon_shield_wood_01",
+      "type": "attachment",
+      "slot": "left_hand_attachment",
+      "body_family": "humanoid",
+      "skeleton": "humanoid_v1",
+      "tags": ["shield", "defense", "knight"],
+      "requires_sockets": ["left_hand"],
+      "attach_to_socket": "left_hand",
+      "animation_style": "sword_shield",
+      "engine_path": "Assets/Weapons/Shield_Wood_01.prefab",
+      "local_transform": {
+        "position": [0.0, 0.0, 0.0],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [1.0, 1.0, 1.0]
+      }
+    },
+    {
+      "id": "wings_ice_01",
+      "type": "attachment",
+      "slot": "back_attachment",
+      "body_family": "humanoid",
+      "skeleton": "humanoid_v1",
+      "tags": ["frost", "wings"],
+      "requires_sockets": ["back"],
+      "attach_to_socket": "back",
+      "engine_path": "Assets/Characters/Attachments/Wings_Ice_01.prefab",
+      "local_transform": {
+        "position": [0.0, 0.0, -0.05],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [1.0, 1.0, 1.0]
+      }
+    },
+    {
+      "id": "cape_holy_01",
+      "type": "attachment",
+      "slot": "back_attachment",
+      "body_family": "humanoid",
+      "skeleton": "humanoid_v1",
+      "tags": ["angelic", "knight", "cape"],
+      "requires_sockets": ["back"],
+      "attach_to_socket": "back",
+      "engine_path": "Assets/Characters/Attachments/Cape_Holy_01.prefab",
+      "local_transform": {
+        "position": [0.0, 0.0, -0.02],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [1.0, 1.0, 1.0]
+      }
+    },
+    {
+      "id": "backpack_arcane_01",
+      "type": "attachment",
+      "slot": "back_attachment",
+      "body_family": "humanoid",
+      "skeleton": "humanoid_v1",
+      "tags": ["wizard", "backpack"],
+      "requires_sockets": ["back"],
+      "attach_to_socket": "back",
+      "engine_path": "Assets/Characters/Attachments/Backpack_Arcane_01.prefab",
+      "local_transform": {
+        "position": [0.0, 0.0, -0.03],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [1.0, 1.0, 1.0]
+      }
+    },
+    {
+      "id": "mat_frost_blue",
+      "type": "material",
+      "slot": "material_theme",
+      "tags": ["frost"],
+      "linked_palette_id": "palette_blue_white",
+      "effect_bias": ["vfx_snow_particles", "vfx_blue_glow"]
+    },
+    {
+      "id": "mat_holy_gold",
+      "type": "material",
+      "slot": "material_theme",
+      "tags": ["angelic", "knight"],
+      "linked_palette_id": "palette_blue_gold",
+      "effect_bias": ["vfx_holy_glow"]
+    },
+    {
+      "id": "mat_neon_steel",
+      "type": "material",
+      "slot": "material_theme",
+      "tags": ["cyberpunk"],
+      "linked_palette_id": "palette_neon_steel",
+      "effect_bias": ["vfx_neon_sparks"]
+    },
+    {
+      "id": "mat_arcane_cloth",
+      "type": "material",
+      "slot": "material_theme",
+      "tags": ["wizard"],
+      "linked_palette_id": "palette_arcane_purple"
+    },
+    {
+      "id": "mat_infernal_bone",
+      "type": "material",
+      "slot": "material_theme",
+      "tags": ["demon"],
+      "linked_palette_id": "palette_infernal_bone"
+    },
+    {
+      "id": "palette_blue_white",
+      "type": "palette",
+      "slot": "palette",
+      "tags": ["frost"],
+      "colors": {"primary": "#A7D8FF", "secondary": "#DFF6FF", "accent": "#4AA3FF", "shadow": "#355C7D"}
+    },
+    {
+      "id": "palette_blue_gold",
+      "type": "palette",
+      "slot": "palette",
+      "tags": ["angelic", "knight"],
+      "colors": {"primary": "#F6F1E1", "secondary": "#D9BC62", "accent": "#A5D8FF", "shadow": "#5D6470"}
+    },
+    {
+      "id": "palette_neon_steel",
+      "type": "palette",
+      "slot": "palette",
+      "tags": ["cyberpunk"],
+      "colors": {"primary": "#8E9AAF", "secondary": "#1F2937", "accent": "#20E3B2", "shadow": "#111827"}
+    },
+    {
+      "id": "palette_arcane_purple",
+      "type": "palette",
+      "slot": "palette",
+      "tags": ["wizard"],
+      "colors": {"primary": "#5E60CE", "secondary": "#7400B8", "accent": "#C77DFF", "shadow": "#3C096C"}
+    },
+    {
+      "id": "palette_infernal_bone",
+      "type": "palette",
+      "slot": "palette",
+      "tags": ["demon"],
+      "colors": {"primary": "#C97B63", "secondary": "#6D2E46", "accent": "#FF6B6B", "shadow": "#2B2D42"}
+    },
+    {
+      "id": "vfx_snow_particles",
+      "type": "vfx",
+      "slot": "aura_effect",
+      "tags": ["frost"]
+    },
+    {
+      "id": "vfx_blue_glow",
+      "type": "vfx",
+      "slot": "aura_effect",
+      "tags": ["frost", "glow"]
+    },
+    {
+      "id": "vfx_holy_glow",
+      "type": "vfx",
+      "slot": "aura_effect",
+      "tags": ["angelic", "glow"]
+    },
+    {
+      "id": "vfx_neon_sparks",
+      "type": "vfx",
+      "slot": "aura_effect",
+      "tags": ["cyberpunk", "glow"]
+    },
+    {
+      "id": "anim_one_hand_sword",
+      "type": "animation_set",
+      "slot": "animation_set",
+      "skeleton": "humanoid_v1",
+      "tags": ["samurai", "melee"],
+      "animation_style": "one_hand_sword",
+      "engine_path": "Assets/Animations/Humanoid/One_Hand_Sword.controller"
+    },
+    {
+      "id": "anim_heavy_hammer",
+      "type": "animation_set",
+      "slot": "animation_set",
+      "skeleton": "humanoid_v1",
+      "tags": ["heavy", "hammer"],
+      "animation_style": "heavy_hammer",
+      "engine_path": "Assets/Animations/Humanoid/Heavy_Hammer.controller"
+    },
+    {
+      "id": "anim_staff_magic",
+      "type": "animation_set",
+      "slot": "animation_set",
+      "skeleton": "humanoid_v1",
+      "tags": ["wizard", "staff"],
+      "animation_style": "staff_magic",
+      "engine_path": "Assets/Animations/Humanoid/Staff_Magic.controller"
+    },
+    {
+      "id": "anim_sword_shield",
+      "type": "animation_set",
+      "slot": "animation_set",
+      "skeleton": "humanoid_v1",
+      "tags": ["shield", "knight"],
+      "animation_style": "sword_shield",
+      "engine_path": "Assets/Animations/Humanoid/Sword_Shield.controller"
+    },
+    {
+      "id": "anim_unarmed",
+      "type": "animation_set",
+      "slot": "animation_set",
+      "skeleton": "humanoid_v1",
+      "tags": ["unarmed"],
+      "animation_style": "unarmed",
+      "engine_path": "Assets/Animations/Humanoid/Unarmed.controller"
+    }
+  ]
+}
