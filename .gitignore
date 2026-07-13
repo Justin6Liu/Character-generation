@@ -1,2 +1,14 @@
 # Downloaded assets
 external_assets/
+
+# Nested Unity project generated folders
+character-generation/[Ll]ibrary/
+character-generation/[Tt]emp/
+character-generation/[Oo]bj/
+character-generation/[Ll]ogs/
+character-generation/[Uu]ser[Ss]ettings/
+character-generation/*.csproj
+character-generation/*.sln
+character-generation/*.slnx
+character-generation/.vscode/
+character-generation/.vs/
